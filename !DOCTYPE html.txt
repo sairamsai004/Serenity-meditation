@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serenity | 8 Limbs Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Serenity</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#practice">8 Limbs Practice</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>The 8 Limbs Journey</h1>
+        <p>A 30-minute guided progression through Patanjali's Ashtanga Yoga.</p>
+        <a href="#practice" class="cta-button">Begin Practice</a>
+    </section>
+
+    <section id="practice" class="timer-section">
+        <h2 id="stage-title">1. Yama & Niyama</h2>
+        <p id="stage-desc">Intention & Alignment</p>
+        
+        <div class="timer-container">
+            <div id="time-display">02:00</div>
+            <div class="controls">
+                <button id="start-btn">Start</button>
+                <button id="reset-btn">Reset</button>
+            </div>
+        </div>
+
+        <!-- Progress Tracker -->
+        <ul id="stage-list" class="stage-list">
+            <li id="list-0" class="active-stage">Yama & Niyama (2m)</li>
+            <li id="list-1">Asana (10m)</li>
+            <li id="list-2">Pranayama (10m)</li>
+            <li id="list-3">Pratyahara & Dharana (4m)</li>
+            <li id="list-4">Dhyana & Samadhi (4m)</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Serenity Meditation. Take a deep breath.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
